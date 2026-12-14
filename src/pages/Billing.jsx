@@ -176,7 +176,7 @@ const Billing = () => {
       </Flex>
 
       {/* History, Tax & Dispatch */}
-      <SimpleGrid columns={{ base: 1, xl: 2 }} templateColumns={{ xl: "minmax(0, 2fr) minmax(400px, 0.9fr)" }} gap="5">
+      <SimpleGrid columns={{ base: 1, xl: 2 }} templateColumns={{ xl: "minmax(0, 2fr) minmax(400px, 0.9fr)" }} gap="5" alignItems="start">
         {/* History */}
         <Box bg="bg.surface" rounded="lg" shadow="xs" minW="0">
           <Stack justify="space-between" p="5" direction={{base: "column", sm: "row"}} align={{base: "end", sm: "center"}}>
@@ -191,7 +191,7 @@ const Billing = () => {
           </Stack>
 
           <Table.ScrollArea borderWidth="1px">
-            <Table.Root variant="outline" size="sm">
+            <Table.Root variant="outline">
               <Table.Header>
                 <Table.Row textTransform="uppercase" bg="bg.subtles" fontSize="2xs">
                   <Table.ColumnHeader color="text.muted" fontWeight="semibold"> Invoice ID </Table.ColumnHeader>
